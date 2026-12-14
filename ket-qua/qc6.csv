@@ -11,6 +11,6 @@ sequence_03,cam05,,co,3,0,SNS,Rework,Dong bo lai timestamp cam05 (f0-9) de hieu 
 sequence_04,cam01,,khong,2,0,LBL,Rework,Sua chieu dai cuboid track 5 (9.50 m ve 3.0-6.0 m) va xoa box ma track 90 (f4-11)
 sequence_04,cam03,,khong,0,0,,Release,
 sequence_04,cam05,,khong,2,0,MDL,Rework,Xoa box ma track 90 (f4-11; 0 diem LiDAR) va sua chieu dai cuboid track 5 (f0-19)
-sequence_05,cam01,,chua_kiem,0,0,chua_kiem,Hold,Cho coach phat day27_holdout_seq05.zip sau tag lock-d27 va chay fusion_checks_l2.py 1 lan
-sequence_05,cam03,,chua_kiem,0,0,chua_kiem,Hold,Cho coach phat day27_holdout_seq05.zip sau tag lock-d27 va chay fusion_checks_l2.py 1 lan
-sequence_05,cam05,,chua_kiem,0,0,chua_kiem,Hold,Cho coach phat day27_holdout_seq05.zip sau tag lock-d27 va chay fusion_checks_l2.py 1 lan
+sequence_05,cam01,12,khong,3,0,SNS,Rework,Hieu chuan lai ngoai tham so cam01 tu frame 12-19 (<= 0.5 deg) va sua ID swap track 3-8 tai frame 15
+sequence_05,cam03,,khong,2,0,LBL,Rework,Tach va gan dung ID lien tuc cho cap track 3-8 tu frame 15; cam03 sensor dat chuan (2.3-2.6 px)
+sequence_05,cam05,,khong,2,0,LBL,Rework,Tach va gan dung ID lien tuc cho cap track 3-8 tu frame 15; cam05 sensor dat chuan (2.1-2.2 px)
