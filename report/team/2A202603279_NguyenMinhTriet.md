@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Minh Triết
 - MSSV: 2A202603279
-- Email: 2A202603279@student
+- Email: benny.nee0512@gmail.com
 - Bí danh & vai trò trong nhóm: P1 — Trưởng guideline (chốt ngưỡng `thresholds.yaml`, phân tích phân bố `track_health_01..04.csv`, CUSUM & hồi quy Nhánh C, phụ trách kiểm `sequence_01`)
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
