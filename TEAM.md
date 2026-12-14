@@ -14,7 +14,7 @@ Nhóm gồm 3 thành viên (P3 kiêm Điều phối và Trưởng QC). Dùng c�
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
 |   1 | Nguyễn Minh Triết | 2A202603279 | benny.nee0512@gmail.com | P1 | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố, CUSUM & hồi quy) |
-|   2 | Nguyễn Hữu Thịnh | 2A202603308 | 2A202603308@student | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp, xác nhận cờ) |
+|   2 | Nguyễn Hữu Thịnh | 2A202603308 | nguyenhuuthinh.tabu@gmail.com | P2 | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp, xác nhận cờ) |
 |   3 | Đào Bình An | 2A202603264 | daooan2004@gmail.com | P3 | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt), Trưởng QC (`qc6.csv`) & Điều phối (5 slide) |
 
 Chia sequence 01–04 cho các máy: P1 phụ trách `sequence_01`, P2 phụ trách `sequence_02` và `sequence_03`, P3 phụ trách `sequence_04` và tổng hợp `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.

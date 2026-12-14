@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Hữu Thịnh
 - MSSV: 2A202603308
-- Email: 2A202603308@student
+- Email: nguyenhuuthinh.tabu@gmail.com
 - Bí danh & vai trò trong nhóm: P2 — Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, cập nhật `flags_01..04.csv`, phụ trách kiểm `sequence_02` và `sequence_03`)
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
